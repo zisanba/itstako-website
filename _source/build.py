@@ -136,7 +136,9 @@ def page_html(page, lang):
 <link rel="canonical" href="{canon}">
 <link rel="alternate" hreflang="tr" href="{alt('tr')}">
 <link rel="alternate" hreflang="en" href="{alt('en')}">
-<link rel="icon" type="image/svg+xml" href="{up}favicon.svg">
+<link rel="icon" href="{up}favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{up}favicon-32x32.png">
+<link rel="apple-touch-icon" href="{up}apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
 <style>body{{margin:0;background:#FAF9FD}}a{{text-decoration:none}}img,svg{{max-width:100%}}</style>
@@ -154,9 +156,6 @@ def main():
         d = ROOT / folder if folder else ROOT
         d.mkdir(parents=True, exist_ok=True)
         (d / 'index.html').write_text(page_html(page, lang), encoding='utf-8')
-    svg = re.search(r'<svg[^>]*viewBox="250 195 745 630".*?</svg>', HEADER, re.S).group(0)
-    svg = re.sub(r'\s(width|height)="[^"]*"', '', svg, count=2)
-    (ROOT / 'favicon.svg').write_text(svg, encoding='utf-8')
     urls = [DOMAIN + '/' + (f + '/' if f else '') for _, f in PAGES.values()]
     (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n', encoding='utf-8')
     (ROOT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n', encoding='utf-8')
