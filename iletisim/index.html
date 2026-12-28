@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tako — İletişim</title>
+<meta name="description" content="Tako ile iletişime geçin: demo talebi, teknik soru ya da Premium teklifi.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1D1B44; --ink2:#565370;
+  --night:#131130; --night2:#1B1843;
+  --paper:#F2EDE4; --card:#FBF7F0; --wash:#E9E2D5;
+  --line:#DBD3C4; --line2:#EAE3D6;
+  --coral:#E85D7A; --coral-ink:#B5364F;
+  --lav:#C8BDEB; --pale:#EDE8F7; --deep:#232257;
+  --mute:#7B759B;
+}
+*{box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"DM Sans",system-ui,sans-serif;font-size:15px;line-height:1.55}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;font-weight:600;letter-spacing:-.03em;font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.mono{font-family:"JetBrains Mono",monospace;font-variant-numeric:tabular-nums}
+.eyebrow{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--mute)}
+.btn{background:var(--coral);color:#fff;border-radius:999px;padding:14px 24px;
+  font-size:13.5px;font-weight:500;display:inline-block;font-family:"DM Sans",sans-serif;border:0;cursor:pointer}
+.btn.on-dark{background:#F5F0E7;color:var(--night)}
+.tlink{font-size:13px;border-bottom:1px solid var(--lav);padding-bottom:1px}
+
+/* nav */
+.nav{height:72px;border-bottom:1px solid rgba(255,255,255,.11);background:var(--night);
+  color:#EFEAE1;position:relative;z-index:30}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:100%}
+.nav .logo{font-size:19px;font-weight:600;letter-spacing:-.04em;display:flex;align-items:baseline;
+  gap:7px;color:#fff}
+.nav .logo span{font-size:10px;font-weight:500;letter-spacing:.02em;color:#A29CC0}
+.nav .links{display:flex;gap:26px;font-size:13px;color:#C6C0D8}
+.nav .links a:hover,.nav .links a.on{color:#fff}
+.nav-r{display:flex;align-items:center;gap:18px;font-size:12.5px;color:#C6C0D8}
+.nav-r .btn{padding:10px 18px;font-size:13px}
+
+/* dark hero */
+.cine{position:relative;background:var(--night);color:#F2EEE6;overflow:hidden}
+.cine .wrap{position:relative;z-index:5}
+.glow{position:absolute;right:-6%;top:-2%;width:900px;height:900px;z-index:1;pointer-events:none;
+  background:radial-gradient(circle at 62% 44%,rgba(232,96,122,.52),rgba(233,97,101,.16) 30%,rgba(19,17,48,0) 58%)}
+.glow2{position:absolute;left:-14%;bottom:-30%;width:760px;height:760px;z-index:1;pointer-events:none;
+  background:radial-gradient(circle at 50% 50%,rgba(200,189,235,.16),rgba(19,17,48,0) 62%)}
+.vig{position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:linear-gradient(180deg,rgba(19,17,48,.55),rgba(19,17,48,0) 26%,rgba(19,17,48,0) 62%,rgba(19,17,48,.62))}
+.cine::before{content:"";position:absolute;inset:0;z-index:6;pointer-events:none;opacity:.42;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E")}
+.ground{position:absolute;right:0;top:11%;z-index:1;pointer-events:none;user-select:none}
+.ground .word{display:block;font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:clamp(158px,22vw,318px);
+  line-height:.76;font-weight:600;letter-spacing:-.07em;
+  background:linear-gradient(172deg,rgba(232,226,248,.30),rgba(236,120,137,.17) 62%,rgba(232,93,122,.04));
+  -webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.cine h1{font-size:clamp(40px,5.2vw,74px);line-height:1.0;letter-spacing:-.045em;color:#fff;font-weight:600}
+.cine .lede{margin-top:24px;font-size:17px;line-height:1.55;color:#CFC9DE}
+.cine-cta{display:flex;align-items:center;gap:24px;margin-top:34px}
+.cine-cta .alt{font-size:13.5px;color:#F2EEE6;border-bottom:1px solid rgba(255,255,255,.36);padding-bottom:2px}
+
+/* sections */
+.sec{padding:112px 0}
+.sec.wash{background:var(--wash);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec.dark{background:var(--night);color:#F2EEE6}
+.sec h2{font-size:46px;line-height:1.05;letter-spacing:-.035em;margin-top:14px}
+.sec .lede{margin-top:16px;font-size:15.5px;line-height:1.6;color:var(--ink2)}
+.sec.dark h2{color:#fff}
+.sec.dark .lede{color:#B6B0D0}
+.sec h2 .cr,.cta h2 .cr{color:var(--coral)}
+
+/* cta + footer */
+.cta{background:var(--night);padding:100px 0}
+.cta-in{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.cta h2{font-size:38px;line-height:1.08;color:#FAF9FD;max-width:18ch}
+.cta p{font-size:13px;color:#B6B0D0;margin-top:12px}
+.foot{border-top:1px solid var(--line);padding:40px 0 26px;font-size:12px;color:var(--ink2)}
+.foot .logo{font-size:19px;font-weight:600;letter-spacing:-.04em;display:flex;align-items:baseline;gap:7px;font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+.foot .logo span{font-size:10px;font-weight:500;letter-spacing:.02em;color:var(--ink2)}
+.f-top{display:grid;grid-template-columns:1fr 170px 170px;gap:24px;padding-bottom:28px}
+.f-top p{font-size:12px;line-height:1.7;margin-top:8px}
+.f-col a{display:block;padding:3px 0}
+.f-col a:hover{color:var(--ink)}
+.f-bot{display:flex;justify-content:space-between;border-top:1px solid var(--line2);
+  padding-top:15px;font-size:11.5px}
+
+/* iletisim */
+.nav .links a.on{border-bottom:1px solid #fff;padding-bottom:3px}
+.cta{padding:120px 0}
+.ph{background:var(--night);color:#EFEAE1;padding:80px 0 72px;position:relative;overflow:hidden}
+.ph .wrap{position:relative;z-index:5}
+.ph .eyebrow{color:#8E88AE}
+.ph h1{font-weight:600;font-size:60px;line-height:1.03;letter-spacing:-.04em;color:#fff;margin:22px 0 0}
+.ph .lede{margin-top:20px;font-size:16px;line-height:1.55;color:#CFC9DE;max-width:640px}
+.ph .glow2{left:-8%;top:-30%;bottom:auto;width:640px;height:640px;
+  background:radial-gradient(circle at 50% 50%,rgba(200,189,235,.16),rgba(19,17,48,0) 62%)}
+.cx{padding:130px 0;background:var(--paper)}
+.cx-grid{display:grid;grid-template-columns:640px 1fr;gap:58px;align-items:start}
+.fcard{background:var(--card);border:1px solid var(--line2);border-radius:24px;padding:34px}
+.fcard .eyebrow,.icard .eyebrow{font-size:10.5px;letter-spacing:.18em}
+.fcard h2{font-size:26px;letter-spacing:-.03em;margin-top:18px}
+.fcard .sub{margin-top:14px;font-size:13.5px;color:var(--ink2)}
+.fcard form{margin-top:26px;display:flex;flex-direction:column;gap:18px}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fld{display:flex;flex-direction:column;gap:8px}
+.fld label{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.fld input,.fld select,.fld textarea{font-family:"DM Sans",system-ui,sans-serif;font-size:15px;color:var(--ink);
+  background:#F1ECE3;border:1px solid var(--line2);border-radius:10px;padding:0 15px;min-height:44px;width:100%}
+.fld select{min-height:46px;appearance:none;-webkit-appearance:none;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%231D1B44' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
+.fld textarea{padding:14px 15px;min-height:106px;resize:vertical}
+.fld input::placeholder,.fld textarea::placeholder{color:#A8A2BE}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:2px solid var(--lav);outline-offset:1px;background:#fff}
+.fcard .btn{align-self:flex-start;padding:16px 22px;font-size:14px;margin-top:4px}
+.icard{background:var(--card);border:1px solid var(--line2);border-radius:24px;padding:28px}
+.irow{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--line2)}
+.irow:first-of-type{margin-top:8px}
+.irow:last-of-type{border-bottom:0;padding-bottom:6px}
+.irow .k{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.irow .v{font-size:14px;color:var(--ink)}
+.irow .v.empty{width:35px;height:28px;border:1px dashed #CFC6B3;border-radius:7px;color:#A8A2BE;text-align:center;line-height:25px}
+.inote{margin-top:22px;font-size:13.5px;line-height:1.6;color:var(--ink2);max-width:44ch}
+.inote b{color:var(--ink);font-weight:600}
+
+.how{background:var(--wash);border-top:1px solid var(--line);padding:94px 0 93px;text-align:center}
+.how .eyebrow{font-size:10.5px;letter-spacing:.18em}
+.how h2{font-size:36px;line-height:1.1;letter-spacing:-.035em;margin-top:10px}
+.how .lede{margin-top:17px;font-size:14.5px;color:var(--ink2)}
+.how3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px;text-align:left}
+.how3>div{background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:24px 24px 19px}
+.how3 .n{font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.1em;color:#A99FCF}
+.how3 h3{font-size:18px;letter-spacing:-.025em;margin-top:13px}
+.how3 p{margin-top:8px;font-size:13.5px;line-height:1.55;color:var(--ink2)}
+
+@media (max-width:1180px){
+  .cx-grid{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:900px){
+  .wrap{padding:0 18px}
+  .nav{height:62px}
+  .nav .links{display:none}
+  .nav-r .btn{padding:9px 15px;font-size:12.5px}
+  .ph{padding:48px 0 60px}
+  .ph .lede{font-size:15.5px}
+  .cx{padding:56px 0}
+  .fcard{padding:24px 20px;border-radius:18px}
+  .icard{padding:22px 20px;border-radius:18px}
+  .fr{grid-template-columns:1fr}
+  .how{padding:64px 0 72px}
+  .how h2{font-size:28px}
+  .how3{grid-template-columns:1fr}
+  .cta{padding:56px 0}
+  .cta-in{grid-template-columns:1fr;gap:24px}
+  .cta h2{font-size:28px}
+  .f-top{grid-template-columns:1fr 1fr;gap:20px}
+  .f-top .brand-col{grid-column:1/-1}
+  .f-bot{flex-direction:column;gap:6px}
+}
+
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="/">tako<span>by Techne</span></a>
+  <div class="links"><a href="/ozellikler/">Özellikler</a><a href="/paketler/">Paketler</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/" class="on">İletişim</a></div>
+  <div class="nav-r"><span class="mono">TR · EN</span><a class="btn" href="/iletisim/">Demo</a></div>
+</div></nav>
+
+<section class="ph">
+  <span class="glow2"></span>
+  <div class="wrap">
+    <div class="eyebrow">İletişim</div>
+    <h1>Konuşalım.</h1>
+    <p class="lede">Demo talebi, teknik soru ya da Premium teklifi. Formu doldurun; mağazanızı birlikte kuralım.</p>
+  </div>
+</section>
+
+<section class="cx" id="form"><div class="wrap cx-grid">
+  <div class="fcard">
+    <div class="eyebrow">Demo ve teklif</div>
+    <h2>Bir form, üç konu.</h2>
+    <p class="sub">Hangi konuda yazarsanız yazın, aynı yerden başlıyoruz.</p>
+    <form>
+      <div class="fr">
+        <div class="fld"><label for="f-ad">Ad soyad</label><input id="f-ad" name="name" type="text" placeholder="Adınız ve soyadınız" autocomplete="name"></div>
+        <div class="fld"><label for="f-eposta">E-posta</label><input id="f-eposta" name="email" type="email" placeholder="ornek@magaza.com" autocomplete="email"></div>
+      </div>
+      <div class="fld"><label for="f-magaza">Mağaza</label><input id="f-magaza" name="store" type="text" placeholder="Mağaza adı ya da adresiniz"></div>
+      <div class="fld"><label for="f-konu">Konu</label>
+        <select id="f-konu" name="topic"><option>Demo talebi</option><option>Premium teklifi</option><option>Teknik soru</option></select></div>
+      <div class="fld"><label for="f-mesaj">Mesaj</label><textarea id="f-mesaj" name="message" placeholder="Kısaca neye ihtiyacınız var?"></textarea></div>
+      <button class="btn" type="submit">Gönder</button>
+    </form>
+  </div>
+  <div>
+    <div class="icard">
+      <div class="eyebrow">İletişim bilgileri</div>
+      <div class="irow"><span class="k">E-posta</span><span class="v empty">—</span></div>
+      <div class="irow"><span class="k">Telefon</span><span class="v empty">—</span></div>
+      <div class="irow"><span class="k">Adres</span><span class="v empty">—</span></div>
+      <div class="irow"><span class="k">Web</span><span class="v">itstako.com</span></div>
+    </div>
+    <p class="inote">Mail atın ya da ticket açın; <b>karşınızda bir insan var.</b> İş çözülene kadar bitmiyor.</p>
+  </div>
+</div></section>
+
+<section class="how"><div class="wrap">
+  <div class="eyebrow">Sonrası</div>
+  <h2>Demo nasıl işliyor?</h2>
+  <p class="lede">Üç adım. Kurulum yok, eklenti yok, ayar yok.</p>
+  <div class="how3">
+    <div><div class="n">01</div><h3>Formu doldurun</h3><p>Demo, teklif ya da destek. Konuyu siz seçin, birkaç satır yeter.</p></div>
+    <div><div class="n">02</div><h3>Mağazanızı kurun</h3><p>Panel açılır, şablonu seçersiniz. Açtığınız gün çalışıyor.</p></div>
+    <div><div class="n">03</div><h3>Planınızı sonra seçin</h3><p>Demo bir ay ücretsiz. Plan seçimi demodan sonra.</p></div>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap cta-in">
+  <div>
+    <h2>Tako’yu bir ay ücretsiz deneyin.</h2>
+    <p>Mağazanızı kurun, planınızı demodan sonra seçin.</p>
+  </div>
+  <a class="btn on-dark" href="#form">Formu doldurun</a>
+</div></section>
+
+<footer class="foot"><div class="wrap">
+  <div class="f-top">
+    <div class="brand-col">
+      <a class="logo" href="/">tako<span>by Techne</span></a>
+      <p>Modern ticaret için geliştirildi.<br>Techne tarafından desteklenir.</p>
+    </div>
+    <div class="f-col"><a href="/ozellikler/">Özellikler</a><a href="/paketler/">Paketler</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a></div>
+    <div class="f-col"><a href="#">Gizlilik Politikası</a><a href="#">Kullanım Koşulları</a><a href="#">Çerez Politikası</a></div>
+  </div>
+  <div class="f-bot"><span>© 2026 Techne. Tüm hakları saklıdır.</span><span>itstako.com</span></div>
+</div></footer>
+
+</body>
+</html>
