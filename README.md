@@ -1,9 +1,11 @@
 # itstako.com
 
-Marketing site for Tako (Turkish and English).
+Marketing site for Tako. Five static pages, published as they are by GitHub Pages:
 
-- `_source/pages/`: the page designs (edit these)
-- `_source/build.py`: turns the designs into the real pages; run `python3 _source/build.py`
-- Everything else in the root (`index.html`, `ozellikler/`, `en/` ...) is built output and is what gets published.
+- `index.html` (home)
+- `ozellikler/`
+- `paketler/`
+- `hakkimizda/`
+- `iletisim/`
 
-Settings (domain, contact email, form address) are at the top of `_source/build.py`.
+Each page is a single self-contained HTML file (its CSS is inside it). Edit the file and commit.
