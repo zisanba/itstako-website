@@ -2,9 +2,10 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tako — Paketler</title>
-<meta name="description" content="Tako paketleri: Advanced, Pro ve Premium planları ile B2B ve CRM modülleri.">
+<title>Tako by Techne</title>
+<meta name="description" content="Tako: CRM ve B2B araçlarıyla gelen, geleceğe hazır e-ticaret platformu.">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -442,333 +443,250 @@ body{background:var(--paper);color:var(--ink)}
 .mods .mp{color:var(--ink)}
 .b2b h2{max-width:356px}
 
-
-/* ============ Paketler page ============ */
-.nav .links a.on{color:#fff}
-.pk-eyebrow{display:block;font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.16em;
-  text-transform:uppercase;color:#9B94BC}
-.pk-hero .cine-copy{padding:126px 0 112px;max-width:780px}
-.pk-hero h1{font-size:clamp(38px,4.7vw,66px);margin-top:18px;max-width:19ch}
-.pk-hero .lede{margin-top:20px;max-width:58ch}
-.pk-hero .cine-cta{margin-top:30px}
-.sec-h h2 em{font-style:normal;color:var(--coral)}
-
-/* plan cards */
-.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;align-items:stretch}
+/* ===== pricing: plan cards carried over from the Paketler page ===== */
+.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:60px;align-items:stretch}
 .pcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);
   border-radius:16px;padding:26px 24px 24px}
 .pcard.dark{background:var(--night);border-color:rgba(255,255,255,.14);color:#EFEAE1}
 .pcard .ph{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .pcard .pname{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:17.5px;font-weight:600;letter-spacing:-.025em}
-.pcard .ptag{font-family:"JetBrains Mono",monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--coral-ink);background:#FBEBED;border-radius:999px;padding:4px 9px;white-space:nowrap}
-.pcard.dark .ptag{background:rgba(232,93,122,.18);color:#F6B8C3}
 .pcard .price{display:flex;align-items:baseline;gap:5px;margin-top:16px}
 .pcard .price b{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-size:42px;font-weight:600;
   letter-spacing:-.045em;line-height:1}
 .pcard .price span{font-size:12.5px;color:var(--ink2)}
 .pcard.dark .price span{color:#A9A2C4}
 .pcard .price.small b{font-size:27px;letter-spacing:-.03em;padding-top:8px}
-.pcard .pos{margin-top:12px;font-size:12.8px;line-height:1.55;color:var(--ink2)}
+.pcard .pos{flex:1;margin-top:12px;font-size:12.8px;line-height:1.55;color:var(--ink2)}
 .pcard.dark .pos{color:#B7B1DB}
-.pcard .rule{height:1px;background:var(--line);margin:20px 0 2px}
-.pcard.dark .rule{background:rgba(255,255,255,.13)}
-.plist{list-style:none;margin:0;padding:0;flex:1;display:flex;flex-direction:column;justify-content:space-between}
-.plist li{position:relative;padding-left:15px;padding-top:10px;font-size:12.6px;line-height:1.5}
-.plist li::before{content:"";position:absolute;left:0;top:7px;width:4.5px;height:4.5px;border-radius:50%;background:var(--lav)}
-.plist li b{display:block;font-weight:500;color:inherit}
-.plist li span{display:block;color:var(--ink2);font-size:11.8px;margin-top:2px}
-.pcard.dark .plist li span{color:#A9A2C4}
-.plist li.pgroup{padding-left:0;padding-top:22px;font-family:"JetBrains Mono",monospace;font-size:9px;
-  letter-spacing:.13em;text-transform:uppercase;color:#A9A2D2}
-.plist li.pgroup:first-child{padding-top:14px}
-.plist li.pgroup::before{display:none}
-.pcard.dark .plist li.pgroup{color:#8B85AC}
 .pcard .pcta{margin-top:22px}
 .pcard .pcta .btn{width:100%;justify-content:center}
 .pcard.dark .pcta .btn{background:var(--coral);color:#fff}
-.pcard .pfoot{margin-top:10px;font-size:11px;color:var(--ink2)}
-.pcard.dark .pfoot{color:#8B85AC}
-
-/* comparison table */
-.cmp{width:100%;border-collapse:collapse;margin-top:40px;font-size:13px}
-.cmp th{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:500;font-size:12.5px;text-align:center;
-  color:var(--ink);padding:0 0 14px;width:320px;vertical-align:bottom}
-.cmp th .sub{display:block;margin-top:4px;font-family:"JetBrains Mono",monospace;font-size:10.5px;
-  font-weight:400;letter-spacing:.02em;color:var(--ink2)}
-.cmp th.lab{width:auto;text-align:left;padding:0}
-.cmp thead tr{border-bottom:1px solid var(--ink)}
-.cmp td{padding:14px 0;border-bottom:1px solid var(--line);vertical-align:top}
-.cmp td.f b{font-weight:500;font-size:13.5px;letter-spacing:-.01em}
-.cmp td.f span{font-size:12.5px;color:var(--ink2);line-height:1.5}
-.cmp td.f span::before{content:" \00b7\00a0";margin-left:5px;color:#A9A2D2}
-.cmp td.v{text-align:center;font-size:14px;color:var(--ink);width:320px}
-.cmp td.v.miss{color:#BCB5DC}
-.cmp td.v[data-label]::before{content:attr(data-label);display:none}
-.cmp tr.grp td{padding:30px 0 8px;border-bottom:0;font-family:"JetBrains Mono",monospace;font-size:9.5px;
-  letter-spacing:.14em;text-transform:uppercase;color:#A9A2D2}
-.cmp tbody tr:first-child td{padding-top:26px}
-.cmpnote{margin-top:26px;font-size:12.5px;line-height:1.6;color:var(--ink2);max-width:74ch;
-  border-left:2px solid var(--lav);padding-left:16px}
-
-/* dark price band */
-.pband{background:var(--night);color:#EFEAE1;padding:96px 0}
-.pband-in{display:grid;grid-template-columns:.82fr 1.18fr;gap:60px;align-items:start}
-.pband .pk-eyebrow{color:#8B85AC}
-.pband h2{font-size:36px;line-height:1.06;color:#fff;margin-top:14px;max-width:16ch;letter-spacing:-.035em}
-.pband .btn{margin-top:26px}
-.pnum{list-style:none;margin:0;padding:0}
-.pnum li{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:15px 0;
-  border-top:1px solid rgba(255,255,255,.13);font-size:13.5px;line-height:1.5;color:#D6D1E4}
-.pnum li:first-child{border-top:1px solid rgba(255,255,255,.34)}
-.pnum .no{font-family:"JetBrains Mono",monospace;font-size:11px;color:#8B85AC;padding-top:2px}
-
-/* module cards */
-.mcards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
-.mico{display:block;width:32px;height:32px;margin:0 0 18px;color:var(--ink)}
-.mico svg{display:block;width:32px;height:32px}
-.mcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 24px 22px}
-.mcard .no{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.1em;color:#A9A2D2}
-.mcard h3{font-size:17.5px;margin-top:14px;letter-spacing:-.025em}
-.mcard p{margin-top:8px;font-size:12.8px;line-height:1.55;color:var(--ink2);max-width:42ch}
-.mcard .mp{margin-top:20px;font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.1em;
-  text-transform:uppercase;color:var(--ink2)}
 
 @media (max-width:900px){
-  .pk-hero .cine-copy{padding:56px 0 52px}
-  .pk-hero h1{max-width:none;font-size:32px}
-  .pk-hero .lede{max-width:none}
-  .plan-grid{grid-template-columns:1fr;gap:16px;margin-top:28px}
+  .plan-grid{grid-template-columns:1fr;gap:16px;margin-top:34px}
   .pcard{padding:22px 20px}
   .pcard .price b{font-size:36px}
   .pcard .price.small b{font-size:23px}
-  .cmp{margin-top:28px}
-  .pband{padding:56px 0}
-  .pband-in{grid-template-columns:1fr;gap:30px}
-  .pband h2{font-size:27px;max-width:none}
-  .pnum li{font-size:13px}
-  .mcards{grid-template-columns:1fr;gap:14px;margin-top:24px}
 }
-@media (max-width:760px){
-  .cmp thead{display:none}
-  .cmp,.cmp tbody,.cmp tr,.cmp td{display:block;width:100%}
-  .cmp tbody tr:first-child td{padding-top:0}
-  .cmp tr{border-bottom:1px solid var(--line);padding:14px 0}
-  .cmp td{border-bottom:0;padding:0}
-  .cmp tr.grp{border-bottom:0;padding:22px 0 0}
-  .cmp tr.grp td{padding:0}
-  .cmp td.v{display:inline-block;width:auto;text-align:left;margin-top:9px;margin-right:20px;
-    font-size:12.5px;font-weight:500}
-  .cmp td.v[data-label]::before{display:inline;font-family:"JetBrains Mono",monospace;font-size:9px;
-    letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-right:5px}
-  .cmpnote{margin-top:22px}
-}
-
+.nav .links a.on{color:#fff}
 </style>
 </head>
 <body>
 <nav class="nav"><div class="wrap">
-  <a class="logo" href="/">tako<span>by Techne</span></a>
-  <div class="links"><a href="/ozellikler/">Özellikler</a><a href="/paketler/" class="on">Paketler</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a></div>
-  <div class="nav-r"><span class="mono">TR · EN</span><a class="btn" href="/iletisim/">Demo</a></div>
+  <a class="logo" href="/onizleme/">tako<span>by Techne</span></a>
+  <div class="links"><a href="/onizleme/ozellikler/">Özellikler</a><a href="/onizleme/paketler/">Paketler</a><a href="/onizleme/hakkimizda/">Hakkımızda</a><a href="/onizleme/iletisim/">İletişim</a></div>
+  <div class="nav-r"><span class="mono">TR · EN</span><a class="btn" href="/onizleme/iletisim/">Demo</a></div>
 </div></nav>
 
-<section class="cine pk-hero">
-  <span class="glow"></span><span class="vig"></span>
+<section class="cine">
+  <span class="glow"></span><span class="glow2"></span><span class="vig"></span>
+  <div class="ground" aria-hidden="true"><span class="word">tako</span></div>
   <div class="wrap">
     <div class="cine-copy">
-      <span class="pk-eyebrow">Paketler</span>
-      <h1>Üç plan, iki ek modül.</h1>
-      <p class="lede">Mağazanızı kendiniz kurun ya da kurulumu bize bırakın. Fiyatlar aylık gösterilir, yıllık faturalandırılır; Premium projeye göre fiyatlanır.</p>
-      <div class="cine-cta"><a class="btn" href="/iletisim/">Ücretsiz demoyu başlat</a></div>
+      <h1>Daha akıllı sat, birlikte büyü.</h1>
+      <p class="lede">CRM ve B2B araçlarıyla gelen, geleceğe hazır e-ticaret platformu.</p>
+      <div class="cine-cta"><a class="btn" href="/onizleme/iletisim/">Ücretsiz demoyu başlat</a></div>
+    </div>
+    <div class="chips" aria-hidden="true">
+      <div class="chip c2">
+        <div class="ch-h">Stok · KG-114</div>
+        <div class="ch-row"><span>Mağaza</span><b>8</b></div>
+        <div class="ch-row"><span>Trendyol</span><b>4</b></div>
+        <div class="ch-row"><span>Hepsiburada</span><b>2</b></div>
+        <div class="ch-row"><span>Bayi siparişi<span class="pill">Onay bekliyor</span></span><b>24</b></div>
+        <div class="ch-row tot"><span>Toplam</span><b>38</b></div>
+      </div>
+      <div class="chip c3">
+        <div class="ch-h">Yapay zekâ</div>
+        <div class="ch-b">Ürün açıklaması hazır</div>
+        <span class="ch-m">Yeniden yaz →</span>
+      </div>
+    </div>
+    <div class="proof">
+      <span class="pl">Pazaryerleri hazır bağlı</span>
+      <div class="pmarks"><span>Trendyol</span><span>Hepsiburada</span><span>Kendi alan adınız</span></div>
+      <div class="pmeta">TR · EN &nbsp;·&nbsp; ₺ · $ · €</div>
     </div>
   </div>
 </section>
 
-<section class="sec" id="planlar"><div class="wrap">
-  <div class="sec-h">
-    <h2>Hangi plan, <em>ne verir.</em></h2>
-    <p>Advanced ve Pro’yu kendiniz kurarsınız; Premium’da mağazayı sizin yerinize biz kurarız. B2B ve CRM, Advanced ve Pro’ya sonradan eklenir.</p>
+<section class="tour">
+  <div class="wrap center-h">
+    <h2>Şablon ya da yapay zekâ.<br><em>Seçim sizin.</em></h2>
+    <p>Hazır bir şablonla başlayın ya da yapay zekâya bırakın. Pazaryerleri ve bayi portalı aynı panelde biter.</p>
   </div>
-
-  <div class="plan-grid">
-
-    <article class="pcard">
-      <div class="ph"><span class="pname">Advanced</span></div>
-      <div class="price"><b>₺5.000</b><span>/ay</span></div>
-      <p class="pos">Mağazanızı kurmak, tasarlamak ve satış yapmak için ihtiyacınız olan her şey.</p>
-      <div class="rule"></div>
-      <ul class="plist">
-        <li class="pgroup">Tasarım ve site</li>
-        <li>Yaratıcı şablonlar ve canlı önizlemeli sayfa düzenleyici</li>
-        <li>Kendi tasarımınız için özel HTML sayfa</li>
-        <li>Blog, sayfa ve SEO alanları</li>
-        <li>Kendi alan adınız, otomatik SSL</li>
-        <li>Çok dilli mağaza</li>
-        <li class="pgroup">Satış</li>
-        <li>Ürün sayısı sınırı yok, varyantlarla birlikte</li>
-        <li>Promosyonlar ve kupon kodları</li>
-        <li>TRY, USD, EUR ve GBP; kurlar otomatik</li>
-        <li>KDV yönetimi hazır</li>
-        <li class="pgroup">Sipariş ve yönetim</li>
-        <li>Sipariş akışı ve faturalar</li>
-        <li>Yönetim paneli: satış, sipariş, müşteri özeti</li>
-        <li>İletişim formu ve gelen kutusu</li>
-      </ul>
-      <div class="pcta"><a class="btn ghost" href="/iletisim/">Demoyu başlat</a></div>
+  <div class="tour-row">
+    <article class="tcard">
+      <div class="frag"><div class="fs"><div class="fs-bar"><span>MODA</span><span>Sepet (2)</span></div><div class="fs-bn">Sonbahar koleksiyonu</div><div class="fs-tiles"><i></i><i></i><i></i></div></div></div>
+      <h3>Mağazanız, sizin tarzınızda</h3>
+      <p>Yaratıcı bir şablon seçin, sürükleyin, yayına alın. Kod yok.</p>
+      <a class="lk" href="/onizleme/paketler/">Tüm planlar →</a>
     </article>
-
-    <article class="pcard">
-      <div class="ph"><span class="pname">Pro</span></div>
-      <div class="price"><b>₺7.000</b><span>/ay</span></div>
-      <p class="pos">Advanced’deki her şey. Ayrıca pazaryerleri ve yapay zekâ.</p>
-      <div class="rule"></div>
-      <ul class="plist">
-        <li class="pgroup">Advanced’e ek olarak</li>
-        <li><b>Yapay zekâyla site tasarımı</b><span>Siteyi sizin için tasarlar.</span></li>
-        <li><b>Yapay zekâyla çeviri</b><span>Sitenin tamamını çevirir.</span></li>
-        <li><b>Yapay zekâyla ürün açıklamaları</b><span>Her ürün için metni yazar.</span></li>
-        <li><b>Trendyol ve Hepsiburada</b><span>Ürün, fiyat ve stok tek yerden yönetilir.</span></li>
-        <li><b>Aylık yapay zekâ hakkı</b><span>Üst sınırlı; aşımda otomatik fatura kesilmez.</span></li>
-      </ul>
-      <div class="pcta"><a class="btn ghost" href="/iletisim/">Demoyu başlat</a></div>
+    <article class="tcard">
+      <div class="frag"><div class="ai"><div class="ai-h"><span>Ürün açıklaması</span><i></i></div><div class="ai-l"></div><div class="ai-l w2"></div><div class="ai-l w3"></div><div class="ai-b">Yeniden yaz</div></div></div>
+      <h3>Yapay zekâ tasarımı</h3>
+      <p>Siteyi, metinleri ve ürün açıklamalarını yapay zekâ yazar.</p>
+      <a class="lk" href="/onizleme/paketler/#planlar">Pro ile →</a>
     </article>
-
-    <article class="pcard dark">
-      <div class="ph"><span class="pname">Premium</span><span class="ptag">Kurulum bizden</span></div>
-      <div class="price small"><b>Projenize göre</b></div>
-      <p class="pos">Mağazanızı sizin yerinize biz kuralım ve tamamen yayına girene kadar yanınızda olalım.</p>
-      <div class="rule"></div>
-      <ul class="plist">
-        <li class="pgroup">Pro’nun tamamı, artı</li>
-        <li>Mağazanızı sizin için tasarlarız</li>
-        <li>Ürün aktarımı ve kataloğun hazırlanması</li>
-        <li>Kurulumun tamamı bizden</li>
-        <li>Birebir görüşmeler</li>
-        <li>Ekibiniz için eğitimler</li>
-        <li>Mağazanız tamamen yayına girene kadar yanınızda</li>
-      </ul>
-      <div class="pcta"><a class="btn" href="/iletisim/">Teklif iste</a></div>
+    <article class="tcard">
+      <div class="frag"><div class="chm"><div class="r"><span>Mağaza</span><i style="--w:80%"></i><b>8</b></div><div class="r"><span>Trendyol</span><i style="--w:44%"></i><b>4</b></div><div class="r"><span>Hepsiburada</span><i style="--w:22%"></i><b>2</b></div><div class="r"><span>Bayi</span><i style="--w:100%"></i><b>24</b></div></div></div>
+      <h3>Pazaryeri entegrasyonları</h3>
+      <p>Trendyol ve Hepsiburada bağlanır. Ürün, fiyat ve stok tek yerden.</p>
+      <a class="lk" href="/onizleme/paketler/">Tüm planlar →</a>
     </article>
-
-  </div>
-</div></section>
-
-<section class="sec" id="farklar" style="padding-top:0"><div class="wrap">
-  <div class="sec-h">
-    <h2>Farklar <em>satır satır.</em></h2>
-    <p>Alan alan karşılaştırma. Bir sütunu baştan sona okuyun: fark nerede başlıyorsa orada görünür.</p>
-  </div>
-
-  <table class="cmp">
-    <thead>
-      <tr><th class="lab"></th><th>Advanced<span class="sub">₺5.000/ay</span></th><th>Pro<span class="sub">₺7.000/ay</span></th></tr>
-    </thead>
-    <tbody>
-      <tr class="grp"><td colspan="3">Mağaza ve ürünler</td></tr>
-      <tr><td class="f"><b>Ürünler ve varyantlar</b><span>her varyanta kendi SKU, fiyat, stok ve görsel; ana ürün de satılır</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Özellikler</b><span>bir kez tanımlanır, her varyant kendi değerini taşır</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Excel ile içe ve dışa aktarma</b><span>1.000 satıra kadar, satır satır hata önizlemesi</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Stok hareketleri</b><span>her değişiklik kayıtlı, elle düzeltmeler dahil</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Teklif modu</b><span>fiyat yerine teklif iste; talep fırsata düşer</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-
-      <tr class="grp"><td colspan="3">Fiyat ve ödeme</td></tr>
-      <tr><td class="f"><b>Fiyat listeleri</b><span>çoklu liste, her biri kendi para biriminde</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>TCMB kurları ve kur kilidi</b><span>günlük kur, sepette sabitlenir</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Ülkeye göre fiyat</b><span>ziyaretçi kendi para birimini görür</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>KDV</b><span>vergi sınıfları, KDV dahil gösterim</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Sepet, ödeme, QNBPay</b><span>kart ödemesi mağazanın kendi üye işyeriyle</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Kargo ve teslim tahmini</b><span>çalışma günleri, kesim saati, eşik üstü ücretsiz</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Siparişler, müşteriler, faturalar</b><span>liste, durum, adres defteri, aylık Excel</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-
-      <tr class="grp"><td colspan="3">Tasarım</td></tr>
-      <tr><td class="f"><b>Dört şablon</b><span>Atelier, Maison, Bento, Mono</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Site tasarımı</b><span>20’ye yakın sayfa tipi, 30’a yakın bölüm tipi</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Kod mağazası, GitHub, CLI</b><span>kendi siteniz, son 20 sürüm saklanır</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-
-      <tr class="grp"><td colspan="3">Arama ve SEO</td></tr>
-      <tr><td class="f"><b>SEO puanı ve SEO sayfaları</b><span>100 üzerinden puan, Google önizlemesi</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Yönlendirmeler, sitemap</b><span>otomatik 301, ürünlerle sitemap</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-
-      <tr class="grp"><td colspan="3">Çeviri</td></tr>
-      <tr><td class="f"><b>Ürün, kategori ve sayfa metinleri</b><span>dil başına saklanır</span></td><td class="v miss" data-label="Advanced">—</td><td class="v" data-label="Pro">✓</td></tr>
-
-      <tr class="grp"><td colspan="3">Yapay zekâ</td></tr>
-      <tr><td class="f"><b>Yapay zekâyla site tasarımı</b><span>tasarım ve metinler</span></td><td class="v miss" data-label="Advanced">—</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Yapay zekâyla çeviri</b><span>sitenin tamamı</span></td><td class="v miss" data-label="Advanced">—</td><td class="v" data-label="Pro">✓</td></tr>
-      <tr><td class="f"><b>Yapay zekâyla ürün açıklamaları</b><span>ürün başına açıklama</span></td><td class="v miss" data-label="Advanced">—</td><td class="v" data-label="Pro">✓</td></tr>
-
-      <tr class="grp"><td colspan="3">Panel</td></tr>
-      <tr><td class="f"><b>Raporlar, ekip, destek</b><span>ciro ve sipariş özeti, dört rol, destek talebi</span></td><td class="v" data-label="Advanced">✓</td><td class="v" data-label="Pro">✓</td></tr>
-    </tbody>
-  </table>
-
-  <p class="cmpnote">Premium bu tabloda yok: bir özellik seti değil, kurulum hizmeti. Pro’nun tüm satırlarını içerir; üstüne mağazanın tasarımı, katalog aktarımı, eğitimler ve yayına kadar destek gelir.</p>
-</div></section>
-
-<section class="pband"><div class="wrap pband-in">
-  <div>
-    <span class="pk-eyebrow">Fiyat</span>
-    <h2>Fiyatın içinde ne var.</h2>
-    <a class="btn" href="#">₺ TRY · aylık gösterim</a>
-  </div>
-  <ol class="pnum">
-    <li><span class="no">01</span><span>Fiyatlar aylık gösterilir, yıllık faturalandırma esastır.</span></li>
-    <li><span class="no">02</span><span>Türk lirası ana para birimi; diğerleri TCMB kuru, marj ve yuvarlamayla hesaplanır.</span></li>
-    <li><span class="no">03</span><span>Demo bir ay ücretsiz; planınızı demodan sonra seçersiniz.</span></li>
-    <li><span class="no">04</span><span>Ek modüller isteğe bağlıdır, plana dahil değildir.</span></li>
-    <li><span class="no">05</span><span>Pro’nun aylık yapay zekâ hakkı üst sınırlıdır; aşımda otomatik fatura kesilmez.</span></li>
-  </ol>
-</div></section>
-
-<section class="sec" id="moduller"><div class="wrap">
-  <div class="sec-h">
-    <h2>Ek modüller.</h2>
-    <p>Advanced ve Pro’ya sonradan eklenir; aylık ücretlidir.</p>
-  </div>
-  <div class="mcards">
-    <article class="mcard">
-      <span class="mico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <rect x="11.5" y="2.5" width="9" height="7.5" rx="1.6"/>
-        <path d="M16 10v7.5"/>
-        <path d="M6 22.5v-5h20v5"/>
-        <rect x="2.5" y="22.5" width="7.5" height="7" rx="1.6"/>
-        <rect x="22" y="22.5" width="7.5" height="7" rx="1.6"/>
-      </svg></span>
+    <article class="tcard">
+      <div class="frag"><div class="b2m"><div class="h"><span>Bayi siparişi</span><span class="tag warn">Onay bekliyor</span></div><div class="r"><span>Ege Tekstil</span><b>₺18.400</b></div><div class="m">#B-2041 · 4 kalem</div></div></div>
       <h3>B2B bayi portalı</h3>
-      <p>Bayiler kendi portalından girer, sipariş aynı panelde toplanır.</p>
-      <div class="mp">Ek modül · ₺3.500/ay</div>
-    </article>
-    <article class="mcard">
-      <span class="mico"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="9.5" cy="8.5" r="4.2"/>
-        <path d="M2 27.5c0-4.6 3.4-7.6 7.5-7.6s7.5 3 7.5 7.6"/>
-        <rect x="18.5" y="11.5" width="11.5" height="9" rx="1.4"/>
-        <path d="M19.3 12.4 24.25 16.3l4.95-3.9"/>
-      </svg></span>
-      <h3>CRM ve pazarlama</h3>
-      <p>Fırsatlar, pano, formlar, kuponlar ve promosyonlar ayrı bir araç olmadan.</p>
-      <div class="mp">Ek modül · ₺2.000/ay</div>
+      <p>Bayiler kendi alan adınızdan giriş yapar; sipariş aynı panelde toplanır.</p>
+      <a class="lk" href="/onizleme/paketler/#moduller">Ek modül · ₺3.500/ay →</a>
     </article>
   </div>
 </section>
 
+<section class="sec" id="ozellikler"><div class="wrap">
+  <div class="sec-h">
+    <h2>E-ticaretiniz tek yerde.</h2>
+    <p>Online mağazanızı açmak, yönetmek ve büyütmek için gereken her şey tek platformda.</p>
+  </div>
+  <div class="index">
+    <div class="irow"><span class="no">01</span><span class="nm">Mağazanız, sizin tarzınızda</span><span class="ds">Yaratıcı bir şablon seçin, sürükleyin, yayına alın. Kod yok.</span><span class="pln"><b>Tüm planlar</b></span></div>
+    <div class="irow"><span class="no">02</span><span class="nm">Yapay zekâ tasarımı</span><span class="ds">Siteyi, metinleri ve ürün açıklamalarını yapay zekâ yazar. Aylık hak ve üst sınır.</span><span class="pln"><b>Pro</b></span></div>
+    <div class="irow"><span class="no">03</span><span class="nm">Her dilde, her para biriminde</span><span class="ds">TR · EN arayüz, ₺ · $ · € satış. Çeviriyi Pro yapar.</span><span class="pln"><b>Tüm planlar</b></span></div>
+    <div class="irow"><span class="no">04</span><span class="nm">Kendi alan adınız</span><span class="ds">Mağazanız kendi alan adınızda yayına girer. SSL otomatik kurulur.</span><span class="pln"><b>Tüm planlar</b></span></div>
+    <div class="irow"><span class="no">05</span><span class="nm">Pazaryeri entegrasyonları</span><span class="ds">Trendyol ve Hepsiburada bağlanır. Ürün, fiyat ve stok tek yerden.</span><span class="pln"><b>Tüm planlar</b></span></div>
+    <div class="irow"><span class="no">06</span><span class="nm">B2B bayi portalı</span><span class="ds">Bayiler kendi alan adınızdan giriş yapar, sipariş aynı panelde toplanır.</span><span class="pln"><span class="x">Ek modül</span> ₺3.500/ay</span></div>
+    <div class="irow"><span class="no">07</span><span class="nm">CRM ve pazarlama</span><span class="ds">Potansiyel müşteriler ve kampanyalar, ayrı bir araç olmadan.</span><span class="pln"><span class="x">Ek modül</span> ₺2.000/ay</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="urun"><div class="wrap">
+  <p class="band-cap"><b>Bir ürün, üç kanal, tek sayı.</b> Mağazada gördüğünüz ürün panelde stok ve kanal olarak durur; bayi siparişi aynı satırdan düşer.</p>
+  <div class="stage">
+    <div class="p p-main">
+      <div class="fbar"><span class="url">moda.tako.store</span><span class="state">Yayında</span></div>
+      <div class="sf-head"><div class="sf-logo">MODA</div><div class="sf-nav"><span>Yeni</span><span>Kadın</span><span>Erkek</span></div><div>Sepet (2)</div></div>
+      <div class="sf-banner"><div><div class="k">Yeni sezon</div><div class="t">Sonbahar koleksiyonu</div></div><span class="sf-cta">Koleksiyonu gör →</span></div>
+      <div class="sf-grid">
+        <div class="prod"><div class="img b"></div><div class="n">Keten Gömlek</div><div class="pr">₺1.290 <em>· S M L</em></div></div>
+        <div class="prod"><div class="img"></div><div class="n">Yün Atkı</div><div class="pr">₺640</div></div>
+        <div class="prod"><div class="img c"></div><div class="n">Deri Cüzdan</div><div class="pr">₺1.450</div></div>
+      </div>
+      <div class="sf-foot"><span>₺ TRY · KDV dahil</span><span>Güvenli ödeme</span><span>TR / EN</span></div>
+    </div>
+    <div class="p p-dark">
+      <div class="fbar dark-bar"><span class="url">panel.tako.com/ürünler</span><span class="state">Panel</span></div>
+      <div class="pn-head"><span class="t">Keten Gömlek · KG-114</span><span class="c">09:41</span></div>
+      <table class="alloc">
+        <tr><td class="ch">Mağaza stoğu</td><td>8</td></tr>
+        <tr><td class="ch">Trendyol</td><td>4</td></tr>
+        <tr><td class="ch">Hepsiburada</td><td>2</td></tr>
+        <tr><td class="ch">Bayi siparişi<span class="tag warn">Onay bekliyor</span></td><td>24</td></tr>
+        <tr class="tot"><td>Toplam stok</td><td>38</td></tr>
+      </table>
+    </div>
+    <div class="p p-order">
+      <div class="order">
+        <div class="oh"><b>Yeni sipariş</b><span class="mono">Trendyol</span></div>
+        <div class="row"><span class="it">Keten Gömlek · M</span><span class="amt">₺1.290</span></div>
+        <div class="meta">#TY-88412 · 09:42</div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="sure"><div class="wrap">
+  <div class="sec-h">
+    <h2>Bir öğleden sonra.</h2>
+    <p>Şablonu seçmek, ürünleri yüklemek ve alan adını bağlamak aynı panelde. Kurulum için ajans ya da geliştirici gerekmez.</p>
+  </div>
+  <div class="steps">
+    <div class="step"><span class="no">01</span><h3>Şablonu seç</h3><p>Yaratıcı bir şablon, logo, renk ve yazı tipi.</p><span class="t">~15 dk</span></div>
+    <div class="step"><span class="no">02</span><h3>Ürünleri yükle</h3><p>Ürünler, fiyatlar, stok ve varyantlar.</p><span class="t">1–2 saat</span></div>
+    <div class="step"><span class="no">03</span><h3>Alan adını bağla</h3><p>SSL otomatik kurulur, mağaza yayına girer.</p><span class="t">~10 dk</span></div>
+    <div class="step"><span class="no">04</span><h3>Pazaryerine aç</h3><p>Trendyol ve Hepsiburada aynı panelden.</p><span class="t">aynı gün</span></div>
+  </div>
+  <p class="steps-note">Süreler ortalama; ürün sayınıza ve hazır içeriğinize göre değişir.</p>
+</div></section>
+
+<section class="b2b" id="b2b"><div class="wrap b2b-in">
+  <div>
+    <h2>Bir mağazadan fazlası.</h2>
+    <p>Hem herkese açık mağazanızı hem bayi portalınızı tek platformdan yönetin. Müşterileriniz alan adınızdan alışveriş yapar; bayileriniz kendi adreslerinden giriş yapar.</p>
+    <div class="price-line"><span>Ek modül</span><b>₺3.500/ay</b></div>
+    <a class="b2b-link" href="/onizleme/iletisim/">Bayi portalı için demo isteyin →</a>
+  </div>
+  <table class="dt">
+    <thead><tr><th>Bayi</th><th>Sipariş</th><th>Durum</th><th>Tutar</th></tr></thead>
+    <tbody>
+      <tr><td>Ege Tekstil</td><td>#B-2041</td><td><span class="tag warn">Onay bekliyor</span></td><td class="num">₺18.400</td></tr>
+      <tr><td>Anadolu Moda</td><td>#B-2038</td><td><span class="tag">Hazırlanıyor</span></td><td class="num">₺7.650</td></tr>
+      <tr><td>Kuzey Giyim</td><td>#B-2035</td><td><span class="tag">Kargoda</span></td><td class="num">₺24.180</td></tr>
+      <tr><td>Ege Tekstil</td><td>#B-2031</td><td><span class="tag">Teslim edildi</span></td><td class="num">₺11.900</td></tr>
+      <tr><td colspan="3">Bu ay toplam</td><td class="num">₺186.200</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section class="sec" id="fiyat"><div class="wrap">
+  <div class="sec-h center-h">
+    <h2>Sade fiyatlandırma, <em>Türk lirasıyla.</em></h2>
+    <p>Üç plan, iki ek modül. Fiyatlar aylık gösterilir, yıllık faturalandırılır.</p>
+  </div>
+  <div class="plan-grid">
+    <article class="pcard">
+      <div class="ph"><span class="pname">Advanced</span></div>
+      <div class="price"><b>₺5.000</b><span>/ay</span></div>
+      <p class="pos">Mağaza, şablonlar, alan adı, pazaryerleri.</p>
+      <div class="pcta"><a class="btn ghost" href="/onizleme/iletisim/">Demoyu başlat</a></div>
+    </article>
+    <article class="pcard">
+      <div class="ph"><span class="pname">Pro</span></div>
+      <div class="price"><b>₺7.000</b><span>/ay</span></div>
+      <p class="pos">Advanced’a ek olarak yapay zekâ tasarımı, çeviri ve ürün açıklamaları.</p>
+      <div class="pcta"><a class="btn ghost" href="/onizleme/iletisim/">Demoyu başlat</a></div>
+    </article>
+    <article class="pcard dark">
+      <div class="ph"><span class="pname">Premium</span></div>
+      <div class="price small"><b>Projenize göre</b></div>
+      <p class="pos">Mağazanızı sizin yerinize biz kuralım ve tamamen yayına girene kadar yanınızda olalım.</p>
+      <div class="pcta"><a class="btn" href="/onizleme/iletisim/">Teklif isteyin</a></div>
+    </article>
+  </div>
+  <div class="mods">
+    <div class="mod"><span class="mn">B2B bayi portalı · ek modül</span><span class="mp">₺3.500/ay</span></div>
+    <div class="mod"><span class="mn">CRM ve pazarlama · ek modül</span><span class="mp">₺2.000/ay</span></div>
+  </div>
+  <div class="pnote"><span>1 ay ücretsiz demo; mağazanızı kurun, planınızı demodan sonra seçin.</span><a class="tlink" href="/onizleme/iletisim/">Ücretsiz demoyu başlat</a></div>
+</div></section>
+
+<section class="sec" id="sss" style="padding-top:0"><div class="wrap">
+  <div class="sec-h">
+    <h2>Satın almadan önce.</h2>
+  </div>
+  <div class="qa">
+    <div class="q"><b>Demo ne kadar sürüyor?</b><p>1 ay, ücretsiz. Planınızı demodan sonra seçersiniz.</p></div>
+    <div class="q"><b>Faturalandırma nasıl?</b><p>Fiyatlar aylık gösterilir, yıllık faturalandırılır.</p></div>
+    <div class="q"><b>Kendi alan adımı kullanabilir miyim?</b><p>Evet. SSL sertifikası otomatik kurulur.</p></div>
+    <div class="q"><b>Pazaryerleri ek ücretli mi?</b><p>Trendyol ve Hepsiburada tüm planlarda dahil.</p></div>
+    <div class="q"><b>B2B portalı ayrı bir ürün mü?</b><p>Hayır, ek modül. Ayda ₺3.500; kendi alan adınızda açılır.</p></div>
+    <div class="q"><b>Yapay zekâ zorunlu mu?</b><p>Hayır. Şablonla da yayına girebilirsiniz; yapay zekâ Pro ile gelir.</p></div>
+  </div>
+</div></section>
+
 <section class="cta"><div class="wrap cta-in">
   <div><h2>Tako’yu bir ay ücretsiz deneyin.</h2><p>Mağazanızı kurun, planınızı demodan sonra seçin.</p></div>
-  <a class="btn on-dark" href="/iletisim/">Ücretsiz demoyu başlat</a>
+  <a class="btn on-dark" href="/onizleme/iletisim/">Ücretsiz demoyu başlat</a>
 </div></section>
 
 <footer class="foot"><div class="wrap">
   <div class="f-top">
     <div class="brand-col">
-      <a class="logo" href="/">tako<span>by Techne</span></a>
+      <a class="logo" href="/onizleme/">tako<span>by Techne</span></a>
       <p>Modern ticaret için geliştirildi.<br>Techne tarafından desteklenir.</p>
     </div>
-    <div class="f-col"><a href="/ozellikler/">Özellikler</a><a href="/paketler/">Paketler</a><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a></div>
+    <div class="f-col"><a href="/onizleme/ozellikler/">Özellikler</a><a href="/onizleme/paketler/">Paketler</a><a href="/onizleme/hakkimizda/">Hakkımızda</a><a href="/onizleme/iletisim/">İletişim</a></div>
     <div class="f-col"><a href="#">Gizlilik Politikası</a><a href="#">Kullanım Koşulları</a><a href="#">Çerez Politikası</a></div>
   </div>
   <div class="f-bot"><span>© 2026 Techne. Tüm hakları saklıdır.</span><span>itstako.com</span></div>
 </div></footer>
-
-</body>
-</html>
+</body></html>
